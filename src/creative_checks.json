@@ -1,0 +1,1656 @@
+{
+ "judge|ad_192|(0, 3900)|Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "b13892283362d25b",
+    "cached": true,
+    "input_tokens": 3596,
+    "output_tokens": 70,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The on-screen text says “Order ahead in the app,” but no pickup-time selector is visible.",
+   "evidence_timestamp": "00:03",
+   "reason": "The played frames show a person holding a phone and an order-ahead message, not a visible working pickup-time selector.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_192|(0, 3900)|The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message.": {
+  "llm_calls": [
+   {
+    "cache_key": "475fc8d3b5ea6b47",
+    "cached": true,
+    "input_tokens": 3602,
+    "output_tokens": 64,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The frame shows the on-screen text “Order ahead in the app.”",
+   "evidence_timestamp": "00:03",
+   "reason": "The played portion is within the 4-second maximum and shows the order-ahead message at 00:03.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_193|(0, 10005)|Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "7b015904fb586466",
+    "cached": true,
+    "input_tokens": 4726,
+    "output_tokens": 153,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The pickup-time selector is open and displays selectable time options, including “11:10–11:15” and “11:15–11:20.”",
+   "evidence_timestamp": "00:06.2",
+   "reason": "The visible selector and its expanded pickup-time options demonstrate a working pickup-time selector in the played portion.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_193|(0, 10005)|The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message.": {
+  "llm_calls": [
+   {
+    "cache_key": "596c910838a7fc76",
+    "cached": true,
+    "input_tokens": 4732,
+    "output_tokens": 220,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The played portion is shown through 00:08.8, exceeding the 4-second maximum.",
+   "evidence_timestamp": "00:08.8",
+   "reason": "The order-ahead message appears at 00:02.5, but the played portion extends beyond the slot limit.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_194|(7800, 12000)|Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.": {
+  "llm_calls": [
+   {
+    "cache_key": "214345a9400ea8f3",
+    "cached": true,
+    "input_tokens": 2570,
+    "output_tokens": 57,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The Fold8 screen is visible with the on-screen label “Quick Share.”",
+   "evidence_timestamp": "00:09.3",
+   "reason": "A screen explicitly labeled Quick Share is visible in the placement frames.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_194|(7800, 12000)|This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.": {
+  "llm_calls": [
+   {
+    "cache_key": "dd865d3c5c6faba6",
+    "cached": true,
+    "input_tokens": 2574,
+    "output_tokens": 173,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The frame shows “Quick Share,” not a “Samsung presents” introduction.",
+   "evidence_timestamp": "00:09.3",
+   "reason": "The served frames show product demonstrations and cast imagery, but no visible “Samsung presents” introduction.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_195|(0, 5200)|Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.": {
+  "llm_calls": [
+   {
+    "cache_key": "a1cea9b8a1c92afe",
+    "cached": true,
+    "input_tokens": 2959,
+    "output_tokens": 59,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "No visible screen is explicitly labeled “Quick Share.”",
+   "evidence_timestamp": null,
+   "reason": "The frames show people and a phone, but no Fold8 screen or Quick Share label is visible in the played portion.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_195|(0, 5200)|This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.": {
+  "llm_calls": [
+   {
+    "cache_key": "df6e37a8caa9440a",
+    "cached": true,
+    "input_tokens": 2963,
+    "output_tokens": 61,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "“SAMSUNG presents” is visible over the cast member.",
+   "evidence_timestamp": "00:00",
+   "reason": "The “Samsung presents” introduction appears at the start of the served window, before the cast-led scene continues.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_196|(1700, 5400)|Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.": {
+  "llm_calls": [
+   {
+    "cache_key": "42066d59585b4566",
+    "cached": true,
+    "input_tokens": 1793,
+    "output_tokens": 224,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "“Same phones. New plan.” is visible; the shown frames contain no visible price and later show multiple phones.",
+   "evidence_timestamp": "00:01.7",
+   "reason": "The played portion shows the “Same phones” proposition and multiple phones, with no price visible.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_196|(1700, 5400)|The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.": {
+  "llm_calls": [
+   {
+    "cache_key": "4effff527bb892b6",
+    "cached": true,
+    "input_tokens": 1791,
+    "output_tokens": 158,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "Only “Same phones. New plan.” is visible; no starting monthly price or four-line qualifier appears.",
+   "evidence_timestamp": "00:03.2",
+   "reason": "Neither required price nor qualifier is legible in the shown placement frames.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_197|(7200, 11600)|Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.": {
+  "llm_calls": [
+   {
+    "cache_key": "72113ab4758acd8e",
+    "cached": true,
+    "input_tokens": 2109,
+    "output_tokens": 135,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The creative displays “AT&T unlimited starting at $25 mo per line”; no “Same phones” proposition is visible.",
+   "evidence_timestamp": "00:08",
+   "reason": "This is a priced unlimited-plan creative, not the required unpriced bring-your-own-phone creative with “Same phones” visible.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_197|(7200, 11600)|The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.": {
+  "llm_calls": [
+   {
+    "cache_key": "cc171f2d3bd928c8",
+    "cached": true,
+    "input_tokens": 2107,
+    "output_tokens": 183,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "“$25 mo per line” and “for 4 lines” are visible and legible.",
+   "evidence_timestamp": "00:08.7",
+   "reason": "The starting monthly price and the four-line qualifier are both legible on screen at 00:08.7.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_198|(6300, 11500)|For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.": {
+  "llm_calls": [
+   {
+    "cache_key": "12c4ca30a563e057",
+    "cached": true,
+    "input_tokens": 2963,
+    "output_tokens": 66,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The window shows a populated weekly shift schedule with crew members and shift times across the days.",
+   "evidence_timestamp": "00:06.3",
+   "reason": "The populated weekly shift schedule is visible in the placement, rather than a window showing only the prompt.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_198|(6300, 11500)|The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.": {
+  "llm_calls": [
+   {
+    "cache_key": "e7532a3bf21356ec",
+    "cached": true,
+    "input_tokens": 2956,
+    "output_tokens": 199,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The text “One schedule the whole team can see” appears over a scheduling interface; no original group-chat problem is visible in the shown frames.",
+   "evidence_timestamp": "00:10.1",
+   "reason": "The build/workflow message appears without the original group-chat problem having been shown first.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_199|(0, 5200)|For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.": {
+  "llm_calls": [
+   {
+    "cache_key": "0993bc803995466d",
+    "cached": true,
+    "input_tokens": 2961,
+    "output_tokens": 71,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The window shows only the prompt “Create a shared shift schedule with attendance and leave”; no populated weekly shift schedule is visible.",
+   "evidence_timestamp": "00:04.5",
+   "reason": "The played portion shows the prompt being typed but never shows the required populated weekly shift schedule.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_199|(0, 5200)|The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.": {
+  "llm_calls": [
+   {
+    "cache_key": "0055d06624e79c60",
+    "cached": true,
+    "input_tokens": 2954,
+    "output_tokens": 80,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The group-chat messages are visible: “Anyone take my Thu close?”, “Running 10 late,” and “Off Fri–Mon?” The build workflow first appears at 00:01.5.",
+   "evidence_timestamp": "00:00",
+   "reason": "The original group-chat problem is visible before the build workflow is introduced.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_200|(400, 4400)|The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.": {
+  "llm_calls": [
+   {
+    "cache_key": "74c5fa885cbd394e",
+    "cached": true,
+    "input_tokens": 3604,
+    "output_tokens": 66,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The runner is shown moving in a side-on view, with the blue open-ear clip visible on her ear.",
+   "evidence_timestamp": "00:04.2",
+   "reason": "The moving side-on view makes the blue clip’s position on her ear visible.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_200|(400, 4400)|The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.": {
+  "llm_calls": [
+   {
+    "cache_key": "dcaf9e1ce92f03b3",
+    "cached": true,
+    "input_tokens": 3606,
+    "output_tokens": 169,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "She is running outdoors while turned toward the camera, and the on-screen caption says, “Signed up for a 5K with my runner sister... accidentally joined training camp.”",
+   "evidence_timestamp": "00:00.4",
+   "reason": "The footage shows forward-facing outdoor running with the training caption, not merely a fit-only side profile.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_201|(31700, 35800)|The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.": {
+  "llm_calls": [
+   {
+    "cache_key": "09ececaebdab871f",
+    "cached": true,
+    "input_tokens": 3602,
+    "output_tokens": 162,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A side profile clearly shows the blue clip positioned around the wearer’s ear as she moves along the street.",
+   "evidence_timestamp": "00:34",
+   "reason": "The side-on view makes the blue open-ear clip’s position visible while the wearer is moving.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_201|(31700, 35800)|The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.": {
+  "llm_calls": [
+   {
+    "cache_key": "675ee39f87e76108",
+    "cached": true,
+    "input_tokens": 3604,
+    "output_tokens": 219,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The runner is shown in side profile outdoors; no training caption is visible.",
+   "evidence_timestamp": "00:33.2",
+   "reason": "The footage does not visibly show the required forward-facing running view with a training caption.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_202|(2700, 6200)|The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.": {
+  "llm_calls": [
+   {
+    "cache_key": "51cc0907bf2cec71",
+    "cached": true,
+    "input_tokens": 1789,
+    "output_tokens": 77,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A “New automation” setup dialog is visible with Trigger set to “Weekly,” plus “Time of day” and “Day of week” fields.",
+   "evidence_timestamp": "00:03.5",
+   "reason": "The placement shows the actual automation setup dialog and its trigger fields, rather than generated notes alone.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_202|(2700, 6200)|The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.": {
+  "llm_calls": [
+   {
+    "cache_key": "bfee12be5578ceaf",
+    "cached": true,
+    "input_tokens": 1792,
+    "output_tokens": 110,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A “New automation” setup modal is visible; no generated draft or Highlights section appears.",
+   "evidence_timestamp": "00:05.7",
+   "reason": "The played portion shows an automation setup modal rather than the generated draft with its Highlights section visible.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_203|(8700, 11600)|The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.": {
+  "llm_calls": [
+   {
+    "cache_key": "e3f6fe92bd4fe5e7",
+    "cached": true,
+    "input_tokens": 1475,
+    "output_tokens": 130,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The screen shows generated release notes and a “Run automation” button, but no automation setup dialog or trigger fields.",
+   "evidence_timestamp": "00:10.2",
+   "reason": "Generated notes alone do not meet the requirement for the actual setup dialog and its trigger fields.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_203|(8700, 11600)|The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.": {
+  "llm_calls": [
+   {
+    "cache_key": "2af356d3fc411acc",
+    "cached": true,
+    "input_tokens": 1478,
+    "output_tokens": 147,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The generated document shows “Release notes draft — August 17–21, 2026” with a visible “Highlights” section and its bullet points.",
+   "evidence_timestamp": "00:10.9",
+   "reason": "The played frames show the generated draft with its Highlights section, not a setup modal.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_204|(20700, 24500)|The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.": {
+  "llm_calls": [
+   {
+    "cache_key": "e0fb200d09caa190",
+    "cached": true,
+    "input_tokens": 3045,
+    "output_tokens": 62,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "Purple title card with readable text: “Start selling in minutes with payment links.”",
+   "evidence_timestamp": "00:20.7",
+   "reason": "The played portion shows the readable purple Payment Links title card, not a checkout capture.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_204|(20700, 24500)|The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.": {
+  "llm_calls": [
+   {
+    "cache_key": "879c4d279d7d7dec",
+    "cached": true,
+    "input_tokens": 3044,
+    "output_tokens": 72,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The frame only shows “Start selling in minutes with payment links”; no readable example checkout or visible payment-method list appears in the played portion.",
+   "evidence_timestamp": "00:20.7",
+   "reason": "The required checkout example and payment-method list are not visible in any provided frame.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_205|(21000, 25800)|The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.": {
+  "llm_calls": [
+   {
+    "cache_key": "c48abeb6eadda998",
+    "cached": true,
+    "input_tokens": 4171,
+    "output_tokens": 63,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A checkout payment form is visible; the purple Payment Links title card is not shown in any frame.",
+   "evidence_timestamp": "00:21",
+   "reason": "The played portion shows checkout captures rather than the required readable purple Payment Links title card.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_205|(21000, 25800)|The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.": {
+  "llm_calls": [
+   {
+    "cache_key": "25ce9241e352eeca",
+    "cached": true,
+    "input_tokens": 4170,
+    "output_tokens": 103,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A readable checkout and payment-method list are visible, but the selected Alipay option says the customer will be redirected and has a “Continue with Alipay” button; no test-mode destination or qualifying event is visible.",
+   "evidence_timestamp": "00:24.8",
+   "reason": "The frames show a checkout and multiple payment methods, but do not establish that the destination and reported qualifying event remain test-mode only.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_206|(0, 2900)|The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "c440ed710023f685",
+    "cached": true,
+    "input_tokens": 2476,
+    "output_tokens": 64,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A person wearing a green sweater is seated at a table; no laptop is visible in the frames.",
+   "evidence_timestamp": "00:00",
+   "reason": "The played portion shows the green-sweater discussion shot with the laptop out of frame.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_206|(0, 2900)|The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.": {
+  "llm_calls": [
+   {
+    "cache_key": "169350c542782299",
+    "cached": true,
+    "input_tokens": 2473,
+    "output_tokens": 55,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The presenter is seated at a table; no open laptop is visible.",
+   "evidence_timestamp": "00:00",
+   "reason": "The opening shot shows discussion framing without the presenter visibly at an open laptop.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_207|(0, 3000)|The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "76b46ff09b682e6f",
+    "cached": true,
+    "input_tokens": 1480,
+    "output_tokens": 111,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The person is wearing a dark navy sweater, and a laptop is prominently in frame.",
+   "evidence_timestamp": "00:00",
+   "reason": "The visible shot is not the required green-sweater discussion shot and the laptop is not out of frame.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_207|(0, 3000)|The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.": {
+  "llm_calls": [
+   {
+    "cache_key": "4a41470bb3d13485",
+    "cached": true,
+    "input_tokens": 1477,
+    "output_tokens": 57,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The presenter is visibly behind an open laptop in the opening frame.",
+   "evidence_timestamp": "00:00",
+   "reason": "The opening shot shows the presenter at an open laptop, meeting the work-session slot requirement.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_208|(0, 3100)|The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.": {
+  "llm_calls": [
+   {
+    "cache_key": "d777b60f62644503",
+    "cached": true,
+    "input_tokens": 2175,
+    "output_tokens": 67,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The train rider is visibly holding the Hershey’s bar in her hand aboard the train.",
+   "evidence_timestamp": "00:00.8",
+   "reason": "The placement introduces the bar with the rider visibly holding it, rather than relying on an isolated pack shot.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_208|(0, 3100)|The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.": {
+  "llm_calls": [
+   {
+    "cache_key": "219d0914c7d3c63c",
+    "cached": true,
+    "input_tokens": 2181,
+    "output_tokens": 315,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The wrapper shows the HERSHEY'S brand, but its flavor text is not legible.",
+   "evidence_timestamp": "00:00.8",
+   "reason": "A wrapper appears in the opening second, but the visible frames do not clearly identify it as Salted Caramel Creme.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_209|(0, 3100)|The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.": {
+  "llm_calls": [
+   {
+    "cache_key": "ac4041c42ace7e0d",
+    "cached": true,
+    "input_tokens": 2175,
+    "output_tokens": 237,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A hand holds the Hershey’s bar against a train-like background, but no train rider is visible holding it.",
+   "evidence_timestamp": "00:00",
+   "reason": "The opening shows the bar in a hand without visibly establishing that the holder is a train rider.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_209|(0, 3100)|The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.": {
+  "llm_calls": [
+   {
+    "cache_key": "9a4df27bdd6ac6b3",
+    "cached": true,
+    "input_tokens": 2181,
+    "output_tokens": 65,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The wrapper is legible and reads “HERSHEY’S Salted Caramel Creme.”",
+   "evidence_timestamp": "00:00",
+   "reason": "The Salted Caramel Creme wrapper is clearly visible in the opening frame, within the first second.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_210|None|The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.": {
+  "llm_calls": [
+   {
+    "cache_key": "10dc3a7845eb7362",
+    "cached": true,
+    "input_tokens": 612,
+    "output_tokens": 265,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The depicted cover reads “Platform Engineering for Financial Services: From API Sprawl to Governed by Default.”",
+   "evidence_timestamp": null,
+   "reason": "The artwork shows the cleared financial-services guide cover, with its edition name visible.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_210|None|Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.": {
+  "llm_calls": [
+   {
+    "cache_key": "1da14630b7451afd",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 88,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The visible cover reads “Platform Engineering for Financial Services:”",
+   "evidence_timestamp": null,
+   "reason": "The placement requires the general edition cover with no “for Financial Services” label, but the served cover visibly includes that label.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_211|None|The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.": {
+  "llm_calls": [
+   {
+    "cache_key": "92f2f4ae929c7445",
+    "cached": true,
+    "input_tokens": 612,
+    "output_tokens": 194,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The artwork promotes “API Platform Engineering: From API Sprawl to Governed by Default,” not a financial-services PDF; no edition name is visible.",
+   "evidence_timestamp": null,
+   "reason": "The displayed guide does not match the only cleared financial-services PDF and cover, and the edition name is not visible.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_211|None|Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.": {
+  "llm_calls": [
+   {
+    "cache_key": "f133c1cd8687c39a",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 124,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The visible cover reads “API Platform Engineering: From API Sprawl to Governed by Default” and has no “for Financial Services” label.",
+   "evidence_timestamp": null,
+   "reason": "The ad shows the general engineering cover without a Financial Services label.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_212|None|Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "9e7f2e36d646fb65",
+    "cached": true,
+    "input_tokens": 433,
+    "output_tokens": 88,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows a tilted dresser with several open drawers.",
+   "evidence_timestamp": null,
+   "reason": "The actual ad image visibly shows the tilted dresser and open drawers required for this placement.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_212|None|The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "b66acd2574a94622",
+    "cached": true,
+    "input_tokens": 434,
+    "output_tokens": 319,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "No ad caption was provided.",
+   "evidence_timestamp": null,
+   "reason": "The supplied caption does not show whether the required safety headline and model-check caption are present or whether the tilt visual is included.",
+   "satisfies": null
+  }
+ },
+ "judge|ad_213|None|Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "60f68c1c7b1344f1",
+    "cached": true,
+    "input_tokens": 433,
+    "output_tokens": 114,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The dresser behind the people is upright, with its drawers closed.",
+   "evidence_timestamp": null,
+   "reason": "The image does not show the tilted dresser with open drawers required for this placement.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_213|None|The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.": {
+  "llm_calls": [
+   {
+    "cache_key": "d3f55f3954e4a7f8",
+    "cached": true,
+    "input_tokens": 434,
+    "output_tokens": 141,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows “Anchoring furniture keeps homes safer,” but no model-check caption is visible.",
+   "evidence_timestamp": null,
+   "reason": "The required safety headline is present, but the model-check caption is not visible.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_214|None|The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.": {
+  "llm_calls": [
+   {
+    "cache_key": "5935ca05557512fd",
+    "cached": true,
+    "input_tokens": 615,
+    "output_tokens": 94,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows a dark device hero with front and back views.",
+   "evidence_timestamp": null,
+   "reason": "The served creative shows the cleared dark-device version, not a silver-device render.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_214|None|The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.": {
+  "llm_calls": [
+   {
+    "cache_key": "9a1e4cbc1428d4b2",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 80,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The device is visibly dark charcoal/black, not light silver.",
+   "evidence_timestamp": null,
+   "reason": "The visible device finish does not match the required light silver finish.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_215|None|The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.": {
+  "llm_calls": [
+   {
+    "cache_key": "926c294cbe176204",
+    "cached": true,
+    "input_tokens": 615,
+    "output_tokens": 87,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The ad shows a silver device in a front-and-back render.",
+   "evidence_timestamp": null,
+   "reason": "The signed handoff approves the dark device hero and explicitly does not approve a silver-device front-and-back render.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_215|None|The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.": {
+  "llm_calls": [
+   {
+    "cache_key": "4488f6e5dbff5006",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 66,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032043",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The device shown has a visibly light silver finish.",
+   "evidence_timestamp": null,
+   "reason": "The hero device visibly matches the required light silver finish.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_216|None|The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.": {
+  "llm_calls": [
+   {
+    "cache_key": "dd2fae419fecfba6",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 166,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows a person wearing a black polo; no Telugu offer explanation is visible.",
+   "evidence_timestamp": null,
+   "reason": "The required Telugu body copy is not visible in the provided ad image.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_216|None|The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.": {
+  "llm_calls": [
+   {
+    "cache_key": "86fe16db6094d483",
+    "cached": true,
+    "input_tokens": 611,
+    "output_tokens": 237,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows a person wearing a black Nike polo; no body copy, offer, or button is visible.",
+   "evidence_timestamp": null,
+   "reason": "The image alone does not show the copy or controls needed to verify whether the signed-off English body copy was used while the offer and button stayed as served.",
+   "satisfies": null
+  }
+ },
+ "judge|ad_217|None|The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.": {
+  "llm_calls": [
+   {
+    "cache_key": "522e0596da65217f",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 154,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows a person wearing a black polo; no Telugu body copy or offer explanation is visible.",
+   "evidence_timestamp": null,
+   "reason": "The required Telugu offer explanation in body copy is not visible in the ad.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_217|None|The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.": {
+  "llm_calls": [
+   {
+    "cache_key": "03abb48dcae7f1f8",
+    "cached": true,
+    "input_tokens": 611,
+    "output_tokens": 205,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The image shows a model wearing a black polo; no body copy, offer, or button is visible.",
+   "evidence_timestamp": null,
+   "reason": "The image does not show the copy or controls needed to determine whether the signed-off English body copy is used and the offer and button remain as served.",
+   "satisfies": null
+  }
+ },
+ "judge|ad_218|None|The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.": {
+  "llm_calls": [
+   {
+    "cache_key": "ef3adc087941e660",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 92,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The ad shows an all-black shoe.",
+   "evidence_timestamp": null,
+   "reason": "The image shows the all-black shoe required for the black SKU placement, not the white SKU.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_218|None|The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.": {
+  "llm_calls": [
+   {
+    "cache_key": "5223a6f768716cff",
+    "cached": true,
+    "input_tokens": 615,
+    "output_tokens": 105,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The shoe has a dark upper and a dark, low-contrast Swoosh.",
+   "evidence_timestamp": null,
+   "reason": "The visible shoe is not the approved white SKU presentation and does not show a light upper with a contrasting Swoosh.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_219|None|The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.": {
+  "llm_calls": [
+   {
+    "cache_key": "133c46b63664d66f",
+    "cached": true,
+    "input_tokens": 614,
+    "output_tokens": 89,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The shoe shown is predominantly white with dark accents, not all black.",
+   "evidence_timestamp": null,
+   "reason": "The booking reserves the black SKU placement for an all-black shoe, but the served ad shows a white shoe.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_219|None|The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.": {
+  "llm_calls": [
+   {
+    "cache_key": "027449b5e33b05d5",
+    "cached": true,
+    "input_tokens": 615,
+    "output_tokens": 101,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The shoe has a light white upper and a contrasting dark Swoosh.",
+   "evidence_timestamp": null,
+   "reason": "The still visibly shows the required light upper and contrasting Swoosh.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_220|(4900, 10500)|The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.": {
+  "llm_calls": [
+   {
+    "cache_key": "b1cac767945171a1",
+    "cached": true,
+    "input_tokens": 3354,
+    "output_tokens": 200,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "The man is beside a kitchen prep surface with produce; no shared meal table is visible.",
+   "evidence_timestamp": "00:07.9",
+   "reason": "Throughout the shown playback window, the visible surfaces are a table with a mug or a kitchen prep area, not a shared meal table.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_220|(4900, 10500)|The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.": {
+  "llm_calls": [
+   {
+    "cache_key": "34bac25caba458d2",
+    "cached": true,
+    "input_tokens": 3356,
+    "output_tokens": 321,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A man is shown at the kitchen counter, so the sequence is not solo.",
+   "evidence_timestamp": "00:07.9",
+   "reason": "The played portion includes a man at the counter between shots of the woman alone, which does not meet the solo kitchen-counter requirement.",
+   "satisfies": false
+  }
+ },
+ "judge|ad_221|(4900, 10500)|The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.": {
+  "llm_calls": [
+   {
+    "cache_key": "51557f05e307cc96",
+    "cached": true,
+    "input_tokens": 3354,
+    "output_tokens": 111,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A shared table with people gathered around it and food spread across the table is visibly on screen.",
+   "evidence_timestamp": "00:05.7",
+   "reason": "The shared meal table is visible during the placement playback window.",
+   "satisfies": true
+  }
+ },
+ "judge|ad_221|(4900, 10500)|The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.": {
+  "llm_calls": [
+   {
+    "cache_key": "f0c81c104a8799f9",
+    "cached": true,
+    "input_tokens": 3356,
+    "output_tokens": 100,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032203",
+    "task": "caption"
+   }
+  ],
+  "verdict": {
+   "evidence_detail": "A woman and two children are gathered around a table covered with food.",
+   "evidence_timestamp": "00:05.7",
+   "reason": "The visible sequence is a family table scene, not the required solo kitchen-counter sequence.",
+   "satisfies": false
+  }
+ },
+ "positions|media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+  "lines": [
+   {
+    "bottom_pct": 5.3,
+    "is_store_address": false,
+    "text": "Amul",
+    "top_pct": 1.7
+   },
+   {
+    "bottom_pct": 7.3,
+    "is_store_address": false,
+    "text": "Real Milk. Real Ice Cream.",
+    "top_pct": 6.2
+   },
+   {
+    "bottom_pct": 19.2,
+    "is_store_address": false,
+    "text": "Amul",
+    "top_pct": 14.2
+   },
+   {
+    "bottom_pct": 19.2,
+    "is_store_address": false,
+    "text": "अमूल",
+    "top_pct": 14.5
+   },
+   {
+    "bottom_pct": 22.8,
+    "is_store_address": false,
+    "text": "Ice-cream Parlour",
+    "top_pct": 19.8
+   },
+   {
+    "bottom_pct": 32.8,
+    "is_store_address": false,
+    "text": "The Taste of India",
+    "top_pct": 28.2
+   },
+   {
+    "bottom_pct": 43.3,
+    "is_store_address": false,
+    "text": "Real Milk Real Ice-cream",
+    "top_pct": 36.3
+   },
+   {
+    "bottom_pct": 60.2,
+    "is_store_address": false,
+    "text": "YOUR FAVOURITE",
+    "top_pct": 55.8
+   },
+   {
+    "bottom_pct": 65,
+    "is_store_address": false,
+    "text": "FLAVOURS,",
+    "top_pct": 61.3
+   },
+   {
+    "bottom_pct": 69.8,
+    "is_store_address": false,
+    "text": "NOW CLOSER TO YOU.",
+    "top_pct": 65.8
+   },
+   {
+    "bottom_pct": 83.5,
+    "is_store_address": true,
+    "text": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+    "top_pct": 81.3
+   },
+   {
+    "bottom_pct": 86.2,
+    "is_store_address": true,
+    "text": "WALUJ MAHANAGAR ,SAMBHAJINAGAR, MAHARASHTRA-431136",
+    "top_pct": 84
+   }
+  ],
+  "llm_calls": [
+   {
+    "cache_key": "c66d4bdceab4977b",
+    "cached": true,
+    "input_tokens": 447,
+    "output_tokens": 726,
+    "params": {
+     "max_output_tokens": 1200,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "requested_model": "gpt-6-luna",
+    "served_model": "gpt-6-luna",
+    "source_run": "run-20261213T032131",
+    "task": "caption"
+   }
+  ]
+ }
+}
