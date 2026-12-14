@@ -1,0 +1,1 @@
+# No third-party dependencies: the solution uses the Python 3.10+ standard library only.
